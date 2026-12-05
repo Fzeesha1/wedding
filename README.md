@@ -1,9 +1,9 @@
-<!-- <!DOCTYPE html lang="en" class="scroll-smooth"> -->
-<html lang="en" class="scroll-smooth">
+<!DOCTYPE html lang="en" class="scroll-smooth">
+<!-- <html lang="en" class="scroll-smooth"> -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Faisal & Lubna — Wedding Invitation</title>
+    <title>Ali & Alia — Wedding Invitation</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Great Vibes, Playfair Display, Plus Jakarta Sans & Amiri for Arabic -->
@@ -138,7 +138,7 @@
             </div>
 
             <h2 class="font-serif text-2xl sm:text-3xl text-ivoryWarm mb-2">The Wedding Celebration of</h2>
-            <p class="font-script text-5xl sm:text-6xl gold-gradient-text my-3">Faisal &amp; Lubna</p>
+            <p class="font-script text-5xl sm:text-6xl gold-gradient-text my-3">Ali &amp; Alia</p>
             <p class="text-sm text-emerald-100/80 mb-8 font-light">January 01 – 03, 2027 • Talagang, Pakistan</p>
 
             <!-- Interactive Open Button -->
@@ -204,11 +204,11 @@
             <!-- Couple Names (Edit Here!) -->
             <div class="my-6 sm:my-8">
                 <h1 class="font-script text-6xl sm:text-7xl md:text-8xl gold-gradient-text leading-tight py-1">
-                    Faisal Zeeshan
+                    Ali Zeeshan
                 </h1>
                 <div class="font-serif italic text-2xl sm:text-3xl text-goldAntique-300 my-1">&amp;</div>
                 <h1 class="font-script text-6xl sm:text-7xl md:text-8xl gold-gradient-text leading-tight py-1">
-                    Lubna Tahir
+                    Alia Tahir
                 </h1>
             </div>
 
@@ -438,7 +438,7 @@
                 <p class="font-serif italic text-base sm:text-lg text-emerald-100/90 max-w-2xl mx-auto leading-relaxed">
                     "What began with a simple conversation and shared values blossomed into a lifelong promise. As we step into this blessed new chapter together, your prayers, love, and presence mean the world to us."
                 </p>
-                <p class="text-xs uppercase tracking-[0.25em] text-goldAntique-300 mt-6">— Faisal &amp; Lubna</p>
+                <p class="text-xs uppercase tracking-[0.25em] text-goldAntique-300 mt-6">— Ali &amp; Alia</p>
             </div>
 
             <!-- Family Hosts Grid -->
@@ -587,7 +587,7 @@
          FOOTER
          ===================================================================== -->
     <footer class="bg-emeraldRoyal-950 border-t border-goldAntique-500/20 py-10 px-4 text-center text-emerald-100/70">
-        <p class="font-script text-4xl gold-gradient-text mb-2">Faisal &amp; Lubna</p>
+        <p class="font-script text-4xl gold-gradient-text mb-2">Ali &amp; Alia</p>
         <p class="text-xs uppercase tracking-[0.25em] text-goldAntique-400/80 mb-4">#FaisalKiLubna • December 2026</p>
         <p class="text-xs text-emerald-200/50">Crafted with love &amp; prayers • Hosted on GitHub Pages</p>
     </footer>
@@ -600,7 +600,7 @@
          * CONFIGURATION: Easily customize the wedding date and Formspree endpoint here!
          */
         const WEDDING_CONFIG = {
-            coupleNames: "Faisal & Lubna",
+            coupleNames: "Ali & Alia",
             // Barat Date & Time in ISO format (YYYY-MM-DDTHH:MM:SS)
             baratDateISO: "2026-12-20T20:00:00+05:00",
             // Optional: Paste your Formspree URL here (e.g., "https://formspree.io/f/your_id") to receive email RSVPs
@@ -736,14 +736,14 @@
             const icsContent = [
                 "BEGIN:VCALENDAR",
                 "VERSION:2.0",
-                "PRODID:-//Faisal and Lubna Wedding//EN",
+                "PRODID:-//Ali and Alia Wedding//EN",
                 "BEGIN:VEVENT",
                 "UID:faisal-lubna-wedding-2027@github.io",
                 "DTSTAMP:20260101T000000Z",
                 "DTSTART:20261220T150000Z",
                 "DTEND:20261220T190000Z",
-                "SUMMARY:Nikah & Barat of Faisal & Lubna",
-                "DESCRIPTION:You are cordially invited to celebrate the Nikah & Barat of Faisal Ahmed & Lubna Siddiqui.",
+                "SUMMARY:Nikah & Barat of Ali & Alia",
+                "DESCRIPTION:You are cordially invited to celebrate the Nikah & Barat of Ali Ahmed & Alia Siddiqui.",
                 "LOCATION:Serena Grand Ballroom, Islamabad, Pakistan",
                 "END:VEVENT",
                 "END:VCALENDAR"
@@ -753,7 +753,7 @@
             const url = URL.createObjectURL(blob);
             const link = document.createElement("a");
             link.href = url;
-            link.setAttribute("download", "Faisal-and-Lubna-Wedding.ics");
+            link.setAttribute("download", "Ali-and-Alia-Wedding.ics");
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
