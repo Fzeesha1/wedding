@@ -1,2 +1,2 @@
-# wedding
+# Wedding
 Royal Wedding Invitation
