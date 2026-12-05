@@ -134,12 +134,12 @@
 
             <!-- Monogram Crest -->
             <div class="w-24 h-24 mx-auto mb-6 rounded-full border-2 border-goldAntique-400/70 flex items-center justify-center bg-emeraldRoyal-950/70 shadow-inner">
-                <span class="font-script text-4xl gold-gradient-text pr-1">A &amp; Z</span>
+                <span class="font-script text-4xl gold-gradient-text pr-1">F&amp; L</span>
             </div>
 
             <h2 class="font-serif text-2xl sm:text-3xl text-ivoryWarm mb-2">The Wedding Celebration of</h2>
-            <p class="font-script text-5xl sm:text-6xl gold-gradient-text my-3">Ayan &amp; Zara</p>
-            <p class="text-sm text-emerald-100/80 mb-8 font-light">December 19 – 21, 2026 • Islamabad, Pakistan</p>
+            <p class="font-script text-5xl sm:text-6xl gold-gradient-text my-3">Faisal &amp; Lubna</p>
+            <p class="text-sm text-emerald-100/80 mb-8 font-light">January 01 – 03, 2027 • Talagang, Pakistan</p>
 
             <!-- Interactive Open Button -->
             <button id="open-invitation-btn" type="button" class="wax-seal group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-goldAntique-600 via-goldAntique-500 to-goldAntique-400 text-emeraldRoyal-950 font-semibold tracking-wider uppercase text-xs sm:text-sm shadow-xl hover:brightness-110 transition cursor-pointer">
@@ -155,7 +155,7 @@
          ===================================================================== -->
     <header class="fixed top-0 left-0 right-0 z-30 transition-all duration-300" id="navbar">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
-            <a href="#home" class="font-script text-2xl sm:text-3xl text-goldAntique-400 drop-shadow">A &amp; Z</a>
+            <a href="#home" class="font-script text-2xl sm:text-3xl text-goldAntique-400 drop-shadow">F&amp; L</a>
 
             <nav class="hidden md:flex items-center gap-7 text-xs uppercase tracking-[0.2em] font-medium text-ivoryWarm/90 bg-emeraldRoyal-950/70 backdrop-blur-md px-6 py-2.5 rounded-full border border-goldAntique-500/30">
                 <a href="#home" class="hover:text-goldAntique-400 transition">Home</a>
@@ -214,9 +214,9 @@
 
             <!-- Date & Location Pill -->
             <div class="inline-flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-5 px-7 py-3.5 rounded-2xl sm:rounded-full bg-emeraldRoyal-900/90 border border-goldAntique-500/40 text-goldAntique-200 text-sm sm:text-base font-serif tracking-wide mt-2">
-                <span><i class="fa-regular fa-calendar text-goldAntique-400 mr-2"></i>19th – 21st December, 2026</span>
+                <span><i class="fa-regular fa-calendar text-goldAntique-400 mr-2"></i>01 – 03 January, 2027</span>
                 <span class="hidden sm:inline text-goldAntique-500">•</span>
-                <span><i class="fa-solid fa-location-dot text-goldAntique-400 mr-2"></i>Islamabad, Pakistan</span>
+                <span><i class="fa-solid fa-location-dot text-goldAntique-400 mr-2"></i>Talagang, Pakistan</span>
             </div>
 
             <!-- Smooth Scroll Down Button -->
@@ -310,7 +310,7 @@
                         <ul class="space-y-3.5 text-sm text-gray-700 border-t border-gray-100 pt-5">
                             <li class="flex items-start gap-3">
                                 <i class="fa-regular fa-calendar text-goldAntique-600 mt-1 w-4"></i>
-                                <span><strong>Friday, December 19, 2026</strong></span>
+                                <span><strong>Friday, January 01, 2027</strong></span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i class="fa-regular fa-clock text-goldAntique-600 mt-1 w-4"></i>
@@ -318,7 +318,7 @@
                             </li>
                             <li class="flex items-start gap-3">
                                 <i class="fa-solid fa-location-dot text-goldAntique-600 mt-1 w-4"></i>
-                                <span><strong>The Royal Marquee Gardens</strong><br><span class="text-gray-500 text-xs">Sector E-11, Islamabad</span></span>
+                                <span><strong>Mervi Event Complex</strong><br><span class="text-gray-500 text-xs">Talagang</span></span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i class="fa-solid fa-shirt text-goldAntique-600 mt-1 w-4"></i>
@@ -328,7 +328,7 @@
                     </div>
 
                     <div class="mt-8 pt-4 border-t border-gray-100">
-                        <a href="https://maps.google.com/?q=Islamabad,Pakistan" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-ivoryWarm hover:bg-emeraldRoyal-900 text-emeraldRoyal-900 hover:text-goldAntique-200 border border-goldAntique-500/40 font-medium text-xs uppercase tracking-widest transition">
+                        <a href="https://maps.app.goo.gl/QYKBbsNZ6VqSZzieA" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-ivoryWarm hover:bg-emeraldRoyal-900 text-emeraldRoyal-900 hover:text-goldAntique-200 border border-goldAntique-500/40 font-medium text-xs uppercase tracking-widest transition">
                             <i class="fa-solid fa-map-location-dot"></i>
                             <span>View on Google Maps</span>
                         </a>
@@ -354,15 +354,15 @@
                         <ul class="space-y-3.5 text-sm text-emerald-100/90 border-t border-goldAntique-500/20 pt-5">
                             <li class="flex items-start gap-3">
                                 <i class="fa-regular fa-calendar text-goldAntique-400 mt-1 w-4"></i>
-                                <span><strong>Saturday, December 20, 2026</strong></span>
+                                <span><strong>Saturday, January 02, 2027</strong></span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i class="fa-regular fa-clock text-goldAntique-400 mt-1 w-4"></i>
-                                <span>Nikah: 6:30 PM • Barat Arrival: 8:00 PM</span>
+                                <span>Nikah: 11:30 AM • Barat Arrival: 01:00 PM</span>
                             </li>
                             <li class="flex items-start gap-3">
-                                <i class="fa-solid fa-location-dot text-goldAntique-400 mt-1 w-4"></i>
-                                <span><strong>Serena Grand Ballroom</strong><br><span class="text-emerald-200/70 text-xs">Khayaban-e-Suhrawardy, Islamabad</span></span>
+                                <i class="fa-solid fa-location-dot text-goldAntique-600 mt-1 w-4"></i>
+                                <span><strong>Mervi Event Complex</strong><br><span class="text-gray-500 text-xs">Talagang</span></span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i class="fa-solid fa-shirt text-goldAntique-400 mt-1 w-4"></i>
@@ -372,7 +372,7 @@
                     </div>
 
                     <div class="mt-8 pt-4 border-t border-goldAntique-500/20">
-                        <a href="https://maps.google.com/?q=Islamabad+Serena+Hotel" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-goldAntique-600 to-goldAntique-400 text-emeraldRoyal-950 font-semibold text-xs uppercase tracking-widest hover:brightness-110 transition shadow-md">
+                        <a href="https://maps.app.goo.gl/QYKBbsNZ6VqSZzieA" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-goldAntique-600 to-goldAntique-400 text-emeraldRoyal-950 font-semibold text-xs uppercase tracking-widest hover:brightness-110 transition shadow-md">
                             <i class="fa-solid fa-map-location-dot"></i>
                             <span>View on Google Maps</span>
                         </a>
@@ -393,20 +393,20 @@
                         </div>
 
                         <h3 class="font-serif text-2xl sm:text-3xl text-emeraldRoyal-950 mb-1">Reception &amp; Walima</h3>
-                        <p class="text-xs uppercase tracking-widest text-goldAntique-600 font-semibold mb-6">A Grand Banquet Hosted by the Groom's Family</p>
+                        <p class="text-xs uppercase tracking-widest text-goldAntique-600 font-semibold mb-6">FGrand Banquet Hosted by the Groom's Family</p>
 
                         <ul class="space-y-3.5 text-sm text-gray-700 border-t border-gray-100 pt-5">
                             <li class="flex items-start gap-3">
                                 <i class="fa-regular fa-calendar text-goldAntique-600 mt-1 w-4"></i>
-                                <span><strong>Sunday, December 21, 2026</strong></span>
+                                <span><strong>Sunday, January 03, 2027</strong></span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i class="fa-regular fa-clock text-goldAntique-600 mt-1 w-4"></i>
-                                <span>7:30 PM Reception • 9:00 PM Dinner</span>
+                                <span>12:00 PM Reception • 02:00 PM Lunch</span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i class="fa-solid fa-location-dot text-goldAntique-600 mt-1 w-4"></i>
-                                <span><strong>Aura Grande Convention Hall</strong><br><span class="text-gray-500 text-xs">Constitution Avenue, Islamabad</span></span>
+                                <span><strong>City Marriage Hall</strong><br><span class="text-gray-500 text-xs">Constitution Avenue, Islamabad</span></span>
                             </li>
                             <li class="flex items-start gap-3">
                                 <i class="fa-solid fa-shirt text-goldAntique-600 mt-1 w-4"></i>
@@ -416,7 +416,7 @@
                     </div>
 
                     <div class="mt-8 pt-4 border-t border-gray-100">
-                        <a href="https://maps.google.com/?q=Constitution+Avenue+Islamabad" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-ivoryWarm hover:bg-emeraldRoyal-900 text-emeraldRoyal-900 hover:text-goldAntique-200 border border-goldAntique-500/40 font-medium text-xs uppercase tracking-widest transition">
+                        <a href="https://maps.app.goo.gl/QYKBbsNZ6VqSZzieA" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-ivoryWarm hover:bg-emeraldRoyal-900 text-emeraldRoyal-900 hover:text-goldAntique-200 border border-goldAntique-500/40 font-medium text-xs uppercase tracking-widest transition">
                             <i class="fa-solid fa-map-location-dot"></i>
                             <span>View on Google Maps</span>
                         </a>
@@ -438,7 +438,7 @@
                 <p class="font-serif italic text-base sm:text-lg text-emerald-100/90 max-w-2xl mx-auto leading-relaxed">
                     "What began with a simple conversation and shared values blossomed into a lifelong promise. As we step into this blessed new chapter together, your prayers, love, and presence mean the world to us."
                 </p>
-                <p class="text-xs uppercase tracking-[0.25em] text-goldAntique-300 mt-6">— Ayan &amp; Zara</p>
+                <p class="text-xs uppercase tracking-[0.25em] text-goldAntique-300 mt-6">— Faisal &amp; Lubna</p>
             </div>
 
             <!-- Family Hosts Grid -->
@@ -453,12 +453,12 @@
                     <span class="inline-block px-4 py-1 rounded-full bg-emeraldRoyal-100 text-emeraldRoyal-900 text-xs font-semibold uppercase tracking-widest mb-4">
                         Groom's Family
                     </span>
-                    <h4 class="font-serif text-2xl text-emeraldRoyal-950 mb-2">Mr. &amp; Mrs. Tariq Mahmood</h4>
+                    <h4 class="font-serif text-2xl text-emeraldRoyal-950 mb-2">Mr. &amp; Mrs. Hakeem Alam Din</h4>
                     <p class="text-sm text-gray-600 mb-4">Parents of the Groom</p>
                     <div class="h-[1px] w-20 bg-goldAntique-400/50 mx-auto my-4"></div>
                     <p class="text-sm text-gray-700 leading-relaxed">
-                        <strong>Grandparents:</strong> Haji Muhammad Bashir &amp; Family<br>
-                        <strong>Siblings:</strong> Hamza Ahmed, Bilal Ahmed &amp; Ayesha Tariq
+                        <strong>Uncles:</strong> Mazhar Hussain &amp; Family<br>
+                        <strong>Siblings:</strong> Munir Hussain &amp; Family
                     </p>
                 </div>
 
@@ -467,19 +467,19 @@
                     <span class="inline-block px-4 py-1 rounded-full bg-amber-50 text-amber-900 border border-amber-200 text-xs font-semibold uppercase tracking-widest mb-4">
                         Bride's Family
                     </span>
-                    <h4 class="font-serif text-2xl text-emeraldRoyal-950 mb-2">Dr. &amp; Mrs. Kamran Siddiqui</h4>
+                    <h4 class="font-serif text-2xl text-emeraldRoyal-950 mb-2">Dr. &amp; Mr. Ghullam Abbas</h4>
                     <p class="text-sm text-gray-600 mb-4">Parents of the Bride</p>
                     <div class="h-[1px] w-20 bg-goldAntique-400/50 mx-auto my-4"></div>
                     <p class="text-sm text-gray-700 leading-relaxed">
-                        <strong>Grandparents:</strong> Prof. Abdul Wahab Siddiqui &amp; Family<br>
-                        <strong>Siblings:</strong> Zainab Siddiqui, Omar Siddiqui &amp; Hira Kamran
+                        <strong>Parents:</strong> Mr. ABC &amp; Family<br>
+                        <strong>Siblings:</strong> ABC, DEF&amp; XYZ
                     </p>
                 </div>
             </div>
 
             <!-- RSVP Contact Bar -->
             <div class="mt-10 text-center text-sm text-gray-600 reveal">
-                <p>For travel assistance or queries, please contact: <strong class="text-emeraldRoyal-900">+92 300 1234567</strong> (Hamza Ahmed)</p>
+                <p>For travel assistance or queries, please contact: <strong class="text-emeraldRoyal-900">+92 332 8754254</strong> (Aamir Hussain)</p>
             </div>
         </div>
     </section>
@@ -490,7 +490,7 @@
     <section id="rsvp" class="py-20 sm:py-24 px-4 sm:px-6 bg-emeraldRoyal-950 mughal-pattern text-ivoryWarm">
         <div class="max-w-2xl mx-auto reveal">
             <div class="text-center mb-10">
-                <p class="text-xs uppercase tracking-[0.3em] text-goldAntique-400 font-semibold mb-2">Kindly Respond By Dec 10, 2026</p>
+                <p class="text-xs uppercase tracking-[0.3em] text-goldAntique-400 font-semibold mb-2">Kindly Respond By Dec 20, 2027</p>
                 <h2 class="font-serif text-3xl sm:text-5xl text-ivoryWarm mb-3">RSVP &amp; Blessings</h2>
                 <p class="text-emerald-100/80 text-sm sm:text-base">Please let us know which events you will be joining so we can make arrangements accordingly.</p>
             </div>
@@ -587,8 +587,8 @@
          FOOTER
          ===================================================================== -->
     <footer class="bg-emeraldRoyal-950 border-t border-goldAntique-500/20 py-10 px-4 text-center text-emerald-100/70">
-        <p class="font-script text-4xl gold-gradient-text mb-2">Ayan &amp; Zara</p>
-        <p class="text-xs uppercase tracking-[0.25em] text-goldAntique-400/80 mb-4">#AyanKiZara • December 2026</p>
+        <p class="font-script text-4xl gold-gradient-text mb-2">Faisal &amp; Lubna</p>
+        <p class="text-xs uppercase tracking-[0.25em] text-goldAntique-400/80 mb-4">#FaisalKiLubna • December 2026</p>
         <p class="text-xs text-emerald-200/50">Crafted with love &amp; prayers • Hosted on GitHub Pages</p>
     </footer>
 
@@ -600,7 +600,7 @@
          * CONFIGURATION: Easily customize the wedding date and Formspree endpoint here!
          */
         const WEDDING_CONFIG = {
-            coupleNames: "Ayan & Zara",
+            coupleNames: "Faisal & Lubna",
             // Barat Date & Time in ISO format (YYYY-MM-DDTHH:MM:SS)
             baratDateISO: "2026-12-20T20:00:00+05:00",
             // Optional: Paste your Formspree URL here (e.g., "https://formspree.io/f/your_id") to receive email RSVPs
@@ -736,14 +736,14 @@
             const icsContent = [
                 "BEGIN:VCALENDAR",
                 "VERSION:2.0",
-                "PRODID:-//Ayan and Zara Wedding//EN",
+                "PRODID:-//Faisal and Lubna Wedding//EN",
                 "BEGIN:VEVENT",
-                "UID:ayan-zara-wedding-2026@github.io",
+                "UID:faisal-lubna-wedding-2027@github.io",
                 "DTSTAMP:20260101T000000Z",
                 "DTSTART:20261220T150000Z",
                 "DTEND:20261220T190000Z",
-                "SUMMARY:Nikah & Barat of Ayan & Zara",
-                "DESCRIPTION:You are cordially invited to celebrate the Nikah & Barat of Ayan Ahmed & Zara Siddiqui.",
+                "SUMMARY:Nikah & Barat of Faisal & Lubna",
+                "DESCRIPTION:You are cordially invited to celebrate the Nikah & Barat of Faisal Ahmed & Lubna Siddiqui.",
                 "LOCATION:Serena Grand Ballroom, Islamabad, Pakistan",
                 "END:VEVENT",
                 "END:VCALENDAR"
@@ -753,7 +753,7 @@
             const url = URL.createObjectURL(blob);
             const link = document.createElement("a");
             link.href = url;
-            link.setAttribute("download", "Ayan-and-Zara-Wedding.ics");
+            link.setAttribute("download", "Faisal-and-Lubna-Wedding.ics");
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
