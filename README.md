@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ayan & Zara — Wedding Invitation</title>
+    <title>Faisal & Lubna — Wedding Invitation</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Great Vibes, Playfair Display, Plus Jakarta Sans & Amiri for Arabic -->
@@ -204,11 +204,11 @@
             <!-- Couple Names (Edit Here!) -->
             <div class="my-6 sm:my-8">
                 <h1 class="font-script text-6xl sm:text-7xl md:text-8xl gold-gradient-text leading-tight py-1">
-                    Ayan Ahmed
+                    Faisal Zeeshan
                 </h1>
                 <div class="font-serif italic text-2xl sm:text-3xl text-goldAntique-300 my-1">&amp;</div>
                 <h1 class="font-script text-6xl sm:text-7xl md:text-8xl gold-gradient-text leading-tight py-1">
-                    Zara Siddiqui
+                    Lubna Tahir
                 </h1>
             </div>
 
